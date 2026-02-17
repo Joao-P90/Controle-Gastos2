@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle de Gastos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Controle de Gastos</h1>
+
+    <form id="form-gastos">
+      <input type="number" name="valor" placeholder="Digite o valor do gasto" step="0.01" required />
+
+      <select name="categoria" required>
+        <option value="">Selecione</option>
+        <option value="alimentacao">Alimentação</option>
+        <option value="transporte">Transporte</option>
+        <option value="lazer">Lazer</option>
+        <option value="outros">Outros</option>
+      </select>
+
+      <button type="submit">Adicionar</button>
+      <button type="button" id="btn-limpar">Limpar tudo</button>
+    </form>
+
+    <p id="alimentacao">Alimentação: R$ 0,00</p>
+    <p id="transporte">Transporte: R$ 0,00</p>
+    <p id="lazer">Lazer: R$ 0,00</p>
+    <p id="outros">Outros: R$ 0,00</p>
+    <p id="total">Total: R$ 0,00</p>
+  </main>
+
+  <footer>
+    <p>© Todos os direitos reservados.</p>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
